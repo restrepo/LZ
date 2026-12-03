@@ -1157,10 +1157,10 @@ Object.defineProperty(e,"__esModule",{value:!0}),e.mhchemParser=void 0;var r=fun
   <p class="clave">The q-suppression survives only if the mediator is heavier than about 250 MeV.</p>
 </section>
 
-<section class="poster" data-seccion="Tests" data-label="§ 7 · Tests" data-speaker-notes="Section divider: Tests. 3 slides.">
+<section class="poster" data-seccion="Tests" data-label="§ 7 · Tests" data-speaker-notes="Section divider: Tests. 4 slides.">
   <div class="p-num">§ 7</div>
   <h2 class="p-tit">Tests</h2>
-  <div class="p-pie" style="grid-template-columns:repeat(3,1fr)"><span>“If this is signal, then X, Y and Z must also be true”</span><span>Fluke, unmodelled background, or signal?</span><span>Where to read more</span></div>
+  <div class="p-pie" style="grid-template-columns:repeat(4,1fr)"><span>“If this is signal, then X, Y and Z must also be true”</span><span>Fluke, unmodelled background, or signal?</span><span>Can XENONnT check it?</span><span>Where to read more</span></div>
 </section>
 
 
@@ -1202,6 +1202,32 @@ Object.defineProperty(e,"__esModule",{value:!0}),e.mhchemParser=void 0;var r=fun
   <p class="clave">Valuable papers say “if signal, then…”, not “our model explains the event”.</p>
 </section>
 
+<section class="diapositiva compacta" data-seccion="Tests" id="dp-xnt" data-label="Can XENONnT check it?" data-speaker-notes="Same target, independent detector. Published XENONnT and PandaX-4T searches stop far below 248 keV, so a check needs an extended-window reanalysis. Scaling the LZ rate gives about 1.1 expected events in XENONnT: a null result is 33 % likely even if the signal is real. As of December 2026 no extended-window result from XENON or PandaX has appeared.">
+  <p class="ceja">§ 7 · Independent check in xenon</p>
+  <h2 class="titulo">Can XENONnT check it?</h2>
+  <div class="g2">
+    <div class="caja"><h3>Same target, different detector</h3><ul class="lista chico">
+      <li>XENONnT (Gran Sasso) is also a dual-phase <span class="prop" data-pop="pop-ac-lxe">LXe</span> <span class="prop" data-pop="pop-ac-tpc">TPC</span>: any <span class="prop" data-pop="pop-ac-dm">DM</span> reading of the event predicts the <strong>same recoil spectrum</strong> per tonne-year.</li>
+      <li class="frag">Its published <span class="prop" data-pop="pop-ac-wimp">WIMP</span> search (\(\qty{3.1}{t\,yr}\), PRL <strong>135</strong>, 221003) uses <span class="prop" data-pop="pop-nr">NR</span> above \(\qty{3.8}{keV}\) and a window that ends at a few tens of keV: <strong>blind to 248 keV</strong> as published.</li>
+      <li class="frag">A check needs what <span class="prop" data-pop="pop-ac-lz">LZ</span> did: an <strong>extended-window reanalysis</strong> (selections, <span class="prop" data-pop="pop-mssi">MSSI</span> and accidental backgrounds, efficiency up to \(\sim\qty{270}{keV}\)).</li>
+      <li class="frag">Value: different <span class="prop" data-pop="pop-ac-pmt">PMTs</span>, field and calibrations. A detector-specific background would <strong>not</strong> follow the exposure.</li></ul></div>
+    <div class="pila">
+      <div class="caja c2 frag"><h3>How many events?</h3>
+      <table class="tabla chica">
+        <tr><th class="izq">Data set</th><th>Exposure</th><th>\(\mu\) expected</th><th>\(P(0\mid\mu)\)</th></tr>
+        <tr><td class="izq">XENONnT (published)</td><td>\(\qty{3.1}{t\,yr}\)</td><td>1.1</td><td>0.33</td></tr>
+        <tr><td class="izq">PandaX-4T</td><td>\(\qty{1.54}{t\,yr}\)</td><td>0.5</td><td>0.61</td></tr>
+        <tr><td class="izq">Both</td><td>—</td><td>1.6</td><td>0.20</td></tr>
+        <tr><td class="izq"><span class="prop" data-pop="pop-ac-lz">LZ</span>, 1000 live days</td><td>—</td><td>\(\approx4.5\)</td><td>0.01</td></tr>
+      </table>
+      <p class="chico" style="margin:calc(8px*var(--k,1)) 0 0">\(\mu\) from Dent &amp; Newstead, 2609.04673 (scaled to the one <span class="prop" data-pop="pop-ac-lz">LZ</span> event). A null at 95 % CL needs \(\mu\ge3\): \(\approx\qty{8.5}{t\,yr}\) of extended-window XENONnT data.</p></div>
+      <div class="caja c1 frag"><p class="chico" style="margin:0"><strong>Limits of a xenon check.</strong> At 248 keV xenon sits in the <strong>second lobe</strong> of the form factor, \(F^2\approx1.6\times10^{-4}\); argon at 336 keV keeps \(F^2\approx0.056\). Argon also <strong>separates models</strong>: exothermic predicts \(\sim\)4 events per t yr, endothermic none (2609.06153, 2609.15782).</p></div>
+    </div>
+  </div>
+  <div class="kf frag" style="font-size:calc(27px*var(--k,1));text-align:left">Precedent: the XENON1T <span class="prop" data-pop="pop-er">ER</span> excess (2020) was ruled out by XENONnT. As of December 2026 neither XENON nor PandaX has shown an extended-window result.</div>
+  <p class="clave">One expected event: a XENONnT null would not kill the signal, but a second event would make it hard to ignore.</p>
+</section>
+
 <section class="diapositiva compacta" data-seccion="Tests" id="dp-refs" data-label="Selected references">
   <p class="ceja">§ 7 · Selected references (arXiv, September 2026)</p>
   <h2 class="titulo">Where to read more</h2>
@@ -1211,6 +1237,8 @@ Object.defineProperty(e,"__esModule",{value:!0}),e.mhchemParser=void 0;var r=fun
       <li>M. Di Mauro, <em>Dark Matter at the Kinematic Edge</em>, 2609.02608</li>
       <li>C. McCabe, <em>Seasonal dark matter…</em>, 2609.04181</li>
       <li>J. B. Dent, J. L. Newstead, 2609.04673</li>
+      <li>XENON, <em>3.1 t yr WIMP search</em>, PRL 135, 221003 (2025)</li>
+      <li><em>Argon as the test of two interpretations…</em>, 2609.15782</li>
       <li><em>Inferring <span class="prop" data-pop="pop-ac-dm">DM</span> masses and interactions…</em>, 2609.15985</li>
       <li><em>Boosted or Inelastic?</em>, 2609.14799</li>
       <li>G. Gu, L. Li, S.-S. Tang, Y. Xu, 2609.05291</li></ul></div>
