@@ -32,7 +32,7 @@ python .claude/skills/doc_to_interactive_html/scripts/verify_html.py docs/index.
 
 Commit and push `docs/index.html` to `main` to update the site.
 
-> **Note:** the published `docs/index.html` (16:9, 39 slides, "Journal Club" version) was built from a revised lesson
+> **Note:** the published `docs/index.html` (16:9, 40 slides, "Journal Club" version) was built from a revised lesson
 > source that is not yet in the repository. Running `lesson/build.py` now rebuilds the older 33-slide lesson from
 > `lesson/source.html` and would overwrite it; add the revised source to `lesson/source.html` first (and build with
 > `--ratio 16:9`).
